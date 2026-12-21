@@ -38,7 +38,7 @@
 
 | 项目 | 项目介绍 | 项目地址 |
 |---|---|---|
-| **天衍** | 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 | [进入仓库](https://github.com/zy-zmc/tianyan) |
+| **天衍** | 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 | [进入仓库](https://github.com/zy-zmc/tianyan-novel-ai-writer) |
 | **天命** | 经典版 Windows 桌面软件，提供小说设计、章节生成、版本对比与校验工具。 | [进入仓库](https://github.com/zy-zmc/tianming-novel-ai-writer) |
 
 ## 💬 交流群
